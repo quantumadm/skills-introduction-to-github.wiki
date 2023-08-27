@@ -11,6 +11,7 @@ Oracle,DB2,Postgres,MSSQL,SQLite,MySQL,AWS RDS, AWS DB services
 - APP Server
 WebSphere,WebLogic,tuxedo,Tomcat
 - Documentation
+- Software for many vendors
 
 example
 Windows information tip 
