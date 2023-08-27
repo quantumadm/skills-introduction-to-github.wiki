@@ -1,7 +1,20 @@
 
-Welcome to the skills-introduction-to-github wiki!
+
 <pre>
-windows information tip with /format:LIST or /format:TABLE or /format:CSV or /format:HFORM
+- OS and VM
+unix:linux(RHEL,suse,gnu),AIX,HP-UX,Solaris
+vm:VMware, PowerVM, HyperV, OracleVM
+cloud:IBM cloud, AWS, Azure
+windows server, windows
+- DB
+Oracle,DB2,Postgres,MSSQL,SQLite,MySQL,AWS RDS, AWS DB services
+- APP Server
+WebSphere,WebLogic,tuxedo,Tomcat
+- Documentation
+
+example
+Windows information tip 
+with /format:LIST or /format:TABLE or /format:CSV or /format:HFORM
 
 - OS
 wmic os get /?
