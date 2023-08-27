@@ -1,4 +1,6 @@
+
 Welcome to the skills-introduction-to-github wiki!
+<pre>
 wmic process get /format:list
 WMIC process where "Name like '%host%'" get /format:list
 WMIC process where "Name like '%host%'"
@@ -19,3 +21,4 @@ wmic process get /?
 wmic process get name,creationdate
 wmic process where 'name = "winlogon.exe"' get creationdate
 
+</pre>
