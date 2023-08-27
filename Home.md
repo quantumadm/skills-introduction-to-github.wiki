@@ -10,7 +10,9 @@ windows server, windows
 Oracle,DB2,Postgres,MSSQL,SQLite,MySQL,AWS RDS, AWS DB services
 - APP Server
 WebSphere,WebLogic,tuxedo,Tomcat
-- Documentation
+- dev
+js,java,C,python,perl,php......
+- Documentation with MSoffice and html
 - Software for many vendors
 
 example
